@@ -29,7 +29,7 @@ Assignment-2.ipynb: Main analysis notebook with step-by-step code and markdown e
 
 temecula_daily_precip_googlecloud.nc: NetCDF file containing daily mean precipitation time series near Temecula.
 
-Assignment-2-README.md: This file.
+README-Assignment-2.md: This file.
 
 # 🧠 Tools & Libraries
 Python 3.13.7
