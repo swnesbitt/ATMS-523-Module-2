@@ -1,20 +1,14 @@
-# ATMS-523-Module-2
+# ATMS 523 Homework 2
 
-Install required libraries using the `environment.yml` file.  `mamba install environment.yml` then mamba activate `xarray-climate`.
+**Author:** Wenhan Tang (UIN: 678054985)  
+**Dataset:** ERA5 post-processed daily statistics on single levels (Copernicus Climate Data Store, DOI: [10.24381/cds.4991cf48](https://doi.org/10.24381/cds.4991cf48))
 
-The Homework assignment can be completed in a new jupyter notebook that you commit to this repository.
-
-The examples from lecture 3 and 4 are here also.
-
-Make sure you install software as we did in the check in:
-   ```bash
-   mamba env create --prefix $HOME/envs/xarray-climate -f environment.yml
-   mamba activate $HOME/envs/xarray-climate
-   ```
-   or with pip:
-   ```bash
-   python -m venv .venv && source .venv/bin/activate
-   pip install -r requirements.txt
-   ```
-
-   and use this environment when running the codes and for your homework.
+The main code for this homework is in `HW02.ipynb`.
+---
+## Tasks
+- Import and manage ERA5 daily precipitation datasets.
+- Select a 5° × 5° region around Coffeywille, KS.
+- Compute the 95th percentile of daily precipitation.
+- Identify extreme precipitation days and generate composite means.
+- Compare with the 1981–2010 climatological mean.
+- Plot maps of precipitation and anomalies.
